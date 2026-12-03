@@ -159,4 +159,5 @@ Live monitoring of CNC Milling, Hydraulic Stamping Press, and Robotic Welding ma
 Real-time temperature and vibration waveforms with AI-driven machine health trend analysis.
 
 <img width="100%" alt="AI Machine Analytics and Telemetry" src="https://github.com/user-attachments/assets/85439c98-0dd0-44a2-84de-544780ab78bd" />
-
+live smart factory dashboard ="https://digitaltwin-smartfactory-1.onrender.com/"
+api documentation ="https://digitaltwin-smartfactory-1.onrender.com/docs"
